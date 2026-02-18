@@ -218,6 +218,10 @@ Vault Contract:
 Sample Transaction (Autonomous executeCycle):  
 0xb829a53c5f1e07dc9b984e556f35729945e616c8eaa6428e945bf14b9cc5adfa
 
+https://testnet.opbnbscan.com/address/0xabC3D3EABF0d4608C1E27954D4fE028d063FA526
+https://testnet.opbnbscan.com/address/0xEcFA1f481B3903203f825d5E9300d5824E61C23E
+https://testnet.opbnbscan.com/tx/0xb829a53c5f1e07dc9b984e556f35729945e616c8eaa6428e945bf14b9cc5adfa
+
 Notes:
 - Contracts are deployed on opBNB Testnet
 - MockUSDC is used for deterministic testing
